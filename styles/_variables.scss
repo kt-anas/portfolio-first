@@ -1,0 +1,74 @@
+// ============================================
+// DESIGN TOKENS
+// ============================================
+
+// Colors — Light premium palette
+$bg-primary: #ffffff;
+$bg-secondary: #f7f7f9;
+$bg-card: #f2f2f5;
+$bg-card-hover: #eaeaef;
+
+$text-primary: #000000;
+$text-secondary: #555566;
+$text-muted: #999aab;
+
+$accent-primary: #6c63ff;
+$accent-secondary: #a78bfa;
+$accent-glow: rgba(108, 99, 255, 0.1);
+$accent-gradient: linear-gradient(135deg, #6c63ff 0%, #a78bfa 50%, #c084fc 100%);
+
+$border-subtle: rgba(0, 0, 0, 0.08);
+$border-hover: rgba(108, 99, 255, 0.3);
+
+// Typography
+$font-primary: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+$font-display: 'Outfit', 'Inter', sans-serif;
+$font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+$fs-xs: 0.75rem;
+$fs-sm: 0.875rem;
+$fs-base: 1rem;
+$fs-md: 1.125rem;
+$fs-lg: 1.25rem;
+$fs-xl: 1.5rem;
+$fs-2xl: 2rem;
+$fs-3xl: 2.5rem;
+$fs-4xl: 3.5rem;
+$fs-5xl: 5rem;
+$fs-hero: clamp(3rem, 8vw, 7rem);
+
+$fw-light: 300;
+$fw-regular: 400;
+$fw-medium: 500;
+$fw-semibold: 600;
+$fw-bold: 700;
+$fw-black: 900;
+
+// Spacing
+$space-xs: 0.25rem;
+$space-sm: 0.5rem;
+$space-md: 1rem;
+$space-lg: 1.5rem;
+$space-xl: 2rem;
+$space-2xl: 3rem;
+$space-3xl: 4rem;
+$space-4xl: 6rem;
+$space-5xl: 8rem;
+
+// Layout
+$max-width: 1200px;
+$nav-height: 80px;
+
+// Border Radius
+$radius-sm: 6px;
+$radius-md: 12px;
+$radius-lg: 20px;
+$radius-full: 9999px;
+
+// Transitions
+$ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+$ease-in-out-expo: cubic-bezier(0.87, 0, 0.13, 1);
+$transition-fast: 0.2s $ease-out-expo;
+$transition-base: 0.4s $ease-out-expo;
+$transition-slow: 0.6s $ease-out-expo;
+$transition-page: 0.8s $ease-in-out-expo;

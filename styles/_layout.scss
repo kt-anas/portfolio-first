@@ -1,0 +1,91 @@
+// ============================================
+// LAYOUT & STRUCTURE
+// ============================================
+
+.page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: $max-width;
+  margin: 0 auto;
+  padding: 0 $space-xl;
+
+  @media (max-width: 768px) {
+    padding: 0 $space-md;
+  }
+}
+
+// Section spacing
+.section {
+  padding: $space-5xl 0;
+
+  @media (max-width: 768px) {
+    padding: $space-4xl 0;
+  }
+}
+
+// Grid system
+.grid {
+  display: grid;
+  gap: $space-xl;
+
+  &--2 {
+    grid-template-columns: repeat(2, 1fr);
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &--3 {
+    grid-template-columns: repeat(3, 1fr);
+
+    @media (max-width: 900px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 600px) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &--4 {
+    grid-template-columns: repeat(4, 1fr);
+
+    @media (max-width: 900px) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (max-width: 600px) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+// Flex utilities
+.flex {
+  display: flex;
+
+  &--center {
+    align-items: center;
+    justify-content: center;
+  }
+
+  &--between {
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &--column {
+    flex-direction: column;
+  }
+
+  &--gap-sm { gap: $space-sm; }
+  &--gap-md { gap: $space-md; }
+  &--gap-lg { gap: $space-lg; }
+  &--gap-xl { gap: $space-xl; }
+}

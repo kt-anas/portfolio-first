@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Anas — a creative developer passionate about crafting beautiful, performant web experiences.">
+    <title>About — Anas</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body data-barba="wrapper">
+
+    <!-- Transition Overlay -->
+    <div class="transition-overlay" id="transition-overlay">
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+        <div class="col"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="main-nav">
+        <div class="nav__inner">
+            <a href="index.html" class="nav__logo">
+                <span>A</span>nas.
+            </a>
+            <ul class="nav__links">
+                <li><a href="about.html" class="nav__link active">About</a></li>
+                <li><a href="work.html" class="nav__link">Work</a></li>
+                <li><a href="contact.html" class="nav__link">Contact</a></li>
+            </ul>
+            <button class="nav__menu-btn" id="menu-toggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <div class="mobile-menu" id="mobile-menu">
+        <a href="about.html" class="mobile-menu__link">About</a>
+        <a href="work.html" class="mobile-menu__link">Work</a>
+        <a href="contact.html" class="mobile-menu__link">Contact</a>
+    </div>
+
+    <!-- Barba Container -->
+    <div data-barba="container" data-barba-namespace="about">
+        <div class="page-wrapper">
+
+            <!-- About Hero -->
+            <section class="about-hero container">
+                <div>
+                    <h1 class="about-hero__title fade-up stagger-1">
+                        Designing the<br>
+                        <span class="gradient">future</span>, one<br>
+                        pixel at a time.
+                    </h1>
+                </div>
+            </section>
+
+            <!-- About Content -->
+            <section class="about-content container">
+                <div class="about-content__grid">
+                    <div class="about-content__text fade-up stagger-2">
+                        <p>
+                            I'm Anas, a creative developer based in the digital realm. I specialize in building immersive web experiences that blur the line between design and technology.
+                        </p>
+                        <p>
+                            With a deep passion for both aesthetics and engineering, I transform complex ideas into elegant, intuitive interfaces. Every project is an opportunity to push boundaries and explore new possibilities.
+                        </p>
+                        <p>
+                            When I'm not coding, you'll find me exploring design trends, experimenting with new technologies, or contributing to open-source projects that make the web a more beautiful place.
+                        </p>
+                    </div>
+
+                    <div class="skills fade-up stagger-3">
+                        <h2 class="skills__title">Skills & Technologies</h2>
+                        <div class="skills__grid">
+                            <div class="skills__item">
+                                <div class="icon">⚡</div>
+                                <span class="name">JavaScript / TypeScript</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">⚛</div>
+                                <span class="name">React / Next.js</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">🎨</div>
+                                <span class="name">CSS / SCSS / Tailwind</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">🔮</div>
+                                <span class="name">Three.js / WebGL</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">🚀</div>
+                                <span class="name">Node.js / Express</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">✨</div>
+                                <span class="name">GSAP / Framer Motion</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">🗄</div>
+                                <span class="name">MongoDB / PostgreSQL</span>
+                            </div>
+                            <div class="skills__item">
+                                <div class="icon">📐</div>
+                                <span class="name">Figma / Adobe Suite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stats -->
+            <section class="stats container">
+                <div class="stats__grid">
+                    <div class="stats__item fade-up stagger-1">
+                        <div class="number">3+</div>
+                        <div class="label">Years Experience</div>
+                    </div>
+                    <div class="stats__item fade-up stagger-2">
+                        <div class="number">25+</div>
+                        <div class="label">Projects Completed</div>
+                    </div>
+                    <div class="stats__item fade-up stagger-3">
+                        <div class="number">15+</div>
+                        <div class="label">Happy Clients</div>
+                    </div>
+                    <div class="stats__item fade-up stagger-4">
+                        <div class="number">∞</div>
+                        <div class="label">Cups of Coffee</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer container">
+                <div class="footer__inner">
+                    <p class="footer__copy">© 2026 Anas. All rights reserved.</p>
+                    <div class="footer__links">
+                        <a href="https://github.com" target="_blank" class="footer__link">GitHub</a>
+                        <a href="https://linkedin.com" target="_blank" class="footer__link">LinkedIn</a>
+                        <a href="https://twitter.com" target="_blank" class="footer__link">Twitter</a>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@barba/core"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/barba.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

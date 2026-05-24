@@ -1,0 +1,69 @@
+// ============================================
+// PAGE TRANSITION OVERLAY
+// ============================================
+
+.transition-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  z-index: 200;
+  pointer-events: none;
+  display: flex;
+
+  .col {
+    width: 25%;
+    height: 100%;
+    background: $accent-primary;
+    transform: scaleY(0);
+    transform-origin: bottom;
+
+    &:nth-child(2) {
+      background: lighten($accent-primary, 5%);
+    }
+
+    &:nth-child(3) {
+      background: $accent-secondary;
+    }
+
+    &:nth-child(4) {
+      background: lighten($accent-secondary, 8%);
+    }
+  }
+}
+
+// Page-level entrance animations
+.reveal-text {
+  overflow: hidden;
+
+  span {
+    display: inline-block;
+    transform: translateY(100%);
+    opacity: 0;
+    transition: transform 0.8s $ease-out-expo, opacity 0.8s $ease-out-expo;
+  }
+
+  &.revealed span {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s $ease-out-expo, transform 0.8s $ease-out-expo;
+
+  &.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+// Stagger delays for children
+@for $i from 1 through 12 {
+  .stagger-#{$i} {
+    transition-delay: #{$i * 0.08}s;
+  }
+}

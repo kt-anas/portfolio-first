@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# VS Code
+.vscode/
+package-lock.json
+# Sass cache
+.sass-cache/
+
+# Optional: generated CSS (if you want)
+# styles/main.css
